@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <style type="text/css" media="all">
+    /* hero section */
+    .container {
+      display: flex;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    
+    /* kolom kiri */
+    .kiri {
+      flex: 1;
+      padding: 30px;
+      border-right: 1px solid #eee;
+    }
+    
+    .kiri h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    
+    .sosmed a {
+      display: block;
+      margin: 10px 0;
+      color: #555;
+      text-decoration: none;
+    }
+      .sosmed a:hover {
+      color: #007BFF;
+    }
+    /* Kolom kanan */
+
+.kanan {
+
+flex: 1;
+
+padding: 30px;
+
+}
+
+.kanan h2 {
+
+margin-top: 0;
+
+color:#333;
+}
+
+form {
+
+display: flex;
+
+flex-direction: column;
+
+}
+
+label {
+
+margin-top: 10px;
+
+font-weight: bold;
+
+font-size: 14px;
+
+}
+
+input, textarea {
+
+margin-top: 5px;
+
+padding: 10px;
+
+border: 1px solid #ccc;
+
+border-radius: 6px;
+
+font-size: 14px;
+
+}
+
+button {
+
+margin-top: 15px;
+
+padding: 10px;
+
+border: none;
+
+background:#007BFF;
+
+color: white;
+
+font-weight: bold;
+
+border-radius: 6px;
+}
+    
+    button {
+
+margin-top: 15px;
+
+padding: 10px;
+
+border: none;
+
+background:#007BFF;
+
+color: white;
+
+font-weight: bold;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+}
+
+button:hover {
+
+background:#0056b3;
+
+}
+
+
+
+main {
+
+
+
+padding: 20px;
+
+text-align: center;
+}
+footer {
+
+
+background:#0d47a1;
+
+color: white;
+
+text-align: center;
+
+padding: 10px;
+
+margin-top: 20px;
+}
+/* Responsive HP */
+
+@media (max-width: 768px) {
+
+.container {
+
+
+
+flex-direction: column;
+}
+.kiri {
+
+border-right: none;
+
+border-bottom: 1px solid #eee;
+}
+}
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>SMA NEGERI 9 CIREBON</h1>
+    <p>Selamat datang di website sekolah kami</p>
+  </header>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Profil</a>
+    <a href="visi-misi.html">Visi-misi</a>
+    <a href="eskul.html">Eskul</a>
+    <a href="kontak.html" style="color:yellow">kontak</a>
+  </nav>
+  
+  <main>
+    <h1> Hubungi Kami</h1>
+<div class="container">
+<!--Kolom kiri -->
+<div class="kiri">
+<h1>Kontak Kami</h1>
+<p>Silakan hubungi atau ikuti sosial media kami:</p>
+<div class="sosmed">
+  <a href="#">📞 telepon: +62 812-36-457890</a>
+  <a href="#">✉️ email: Info@sekolah.com</a>
+  <a href="#">📍 alamat: JL. merdeka no.12</a>
+  <br>
+  <a href="#">🌐 Instagram</a>
+  <a href="#">🌐Tiktok</a>
+  <a href="#">🌐Youtube</a>
+ </div>
+</div>
+
+<!--kolom kanan -->
+<div class="kanan">
+  <h2>kirim pesan</h2>
+  <form>
+    <label for="nama">nama</label>
+    <input type="teks" name="nama" id="nama" placeholder="masukan nama">
+    
+    <label for="email">email</label>
+    <input type="email" name="email" id="email" placeholder="masukan email">
+    
+    <label for="pesan">pesan</label>
+    <textarea name="pesan" id=pesan rows="4" pla="tulis pesan..."></textarea>
+    
+    <button type="submit">kirim</button>
+  </form>
+  </div>
+</div>
+  </main>
+  <footer>
+    &copy; 2025 SMA NEGERI 9 KOTA CIREBON
+  </footer>
+</main>
+</body>
+</html>

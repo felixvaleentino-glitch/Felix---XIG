@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  <style type="text/css" media="all">
+      ul, ol {
+    padding-left: 20px;
+}
+/* Hero Section */
+ .container {
+     display: flex;
+     max-width: 900px;
+     margin: auto;
+     background: white;
+     border-radius: 10px;
+     box-shadow: 0 4px 12px  rgba(0,0,0,0.1);
+     overflow: hidden;
+ }
+ 
+ /* Kolom kiri */
+ .kiri {
+     flex: 1;
+     padding: 30px;
+     border-right: 1px solid #eee;
+ }
+ .kiri h2 {
+     margin-top: 0;
+     color: #333;
+ }
+ 
+ .sosmed a {
+     display: block;
+     margin: 10px 0;
+     color: #555;
+     text-decoration: none;
+ }
+ 
+ .sosmed a:hover {
+     color: #007BFF;
+ }
+ /* Kolom kanan */
+ .kanan {
+     flex: 1;
+     padding: 30px;
+ }
+ 
+ .kanan h2 {
+     margin-top: 0;
+     color: #333;
+ }
+ 
+ form {
+     display: flex;
+     flex-direction: column;
+}
+ 
+ label {
+     margin-top: 10px;
+     font-weight: bold;
+     font-size: 14px;
+ }
+ 
+ input, t textarea {
+     margin-top: 5px;
+     padding: 10px;
+     border: 1px solid #ccc;
+     border-radius: 6px;
+     font-size: 14px;
+ }
+ button {
+     margin-top: 15px;
+     padding: 10px;
+     border: none;
+     background: #007BFF;
+     color: white;
+     font-weight: bold;
+     border-radius: 6px;
+ }
+ 
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>SMA NEGERI 9 CIREBON</h1>
+    <p>Selamat datang di website sekolah kami</p>
+  </header>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html" >Profil</a>
+    <a href="visi-misi.html" style="color:yellow">Visi-misi</a>
+    <a href="eskul.html">Eskul</a>
+    <a href="kontak.html">kontak</a>
+  </nav>
+  
+  <main>
+    <section class="container">
+      <div class="card"
+      <h2>visi</h2>
+      <p>
+        "menjadi sekolah unggul dalam prestasi, berkarakter,dan berwawasan lingkungan"
+      </p>
+    </div>
+    
+    <div class="card">
+      <h2>misi</h2>
+      <ol>
+        <li>meningkatkan kualitas pembelajaran.</li>
+        <li>mengembangkan potensi siswa secara optimal.</li>
+        <li>membentuk karakter disiplin dan tanggung jawab.</li>
+        <li>menciptakan lingkungan belajar yang nyaman dan bersih.</li>
+      </ol>
+    </div>
+    </section>
+    
+  </main>
+  <footer>
+    &copy; 2025 SMA NEGERI 9 KOTA CIREBON
+  </footer>
+</main>
+</body>
+</html>

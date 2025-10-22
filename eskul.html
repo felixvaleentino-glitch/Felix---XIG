@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>SMAN 9 CIREBON</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+     /*hero section */
+     .tentang{
+       display:flex;
+       align-items:center;
+       justify-content: center;
+       max-width: 900px;
+       margin: auto;
+       background: white;
+       border-radius: 10px;
+       box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+       overflow:hidden;
+     }
+     .gambar{
+       flex: 1;
+     }
+     .gambar img{
+       width: 100%;
+       height: auto;
+       display: block;
+     }
+     .teks {
+     flex:1;
+     padding:30px;
+     }
+     .teks h2{
+       margin-top: 0;
+       font-size: 28px;
+       color:#555;
+       line-height: 1.6;
+     }
+     /*konten*/
+     main{
+       flex: 1;/*biar ngisi ruang kosong*/
+       padding: 20px;
+       text-align: center;
+     }
+     footer{
+       background:#0d47a1;
+       color: white ;
+       text-align: center;
+       padding: 10px;
+       margin-top: 20px;
+     }
+     /*hero section*/
+     h3{
+       text-align:center ;
+       color:#333;
+       margin-bottom:30px ;
+     }
+     .grid{
+       display:grid ;
+       grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+       gap: 20px;
+       max-width: ;
+       margin: auto;
+     }
+     .card{
+       background:#fff ;
+       padding:20px ;
+       border-radius:10px ;
+       box-shadow:0 3px 8px rgba(0,0,0,0.1) ;
+       text-align:center ;
+       transition:transform 0.2s;
+     }
+     .card:hover{
+       transform:TranslateY(-5px);
+     }
+     .card h2{
+       margin: 0;
+       font-size: 18px;
+       color: #1565c0;
+     }
+     .card p{
+      font-size:. 14px; 
+      color: #555;
+     }
+    </style>
+</head>
+
+<body>
+  <header>
+    <h1>SMA NEGERI 9 CIREBON</h1>
+    <p>Selamat datang di website sekolah kami</p>
+  </header>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Profil</a>
+    <a href="visi-misi.html">Visi-misi</a>
+    <a href="eskul.html" style="color:yellow">Eskul</a>
+    <a href="kontak.html">kontak</a>
+  </nav>
+  
+  <main>
+   <h3>Ekstrakurikuler SMAN 9 Kota Cirebon</h3>
+   
+   <section clas="grid">
+     <div class="card">
+       <h2>Pramuka</h2>
+       <p>Mengajarkan kemandirian, disiplin,dan kepimpinan.</p>
+     </div>
+     <div class="card">
+       <h2>PMR</h2>
+       <p>Belajar keterampilan pertolongan pertama dan kepedulian sosial.</p>
+     </div>
+     <div class="card">
+       <h2>Basket</h2>
+       <p>Melatih fisik, kerjasama tim, dan sportivitas.</p>
+     </div>
+     <div class="card">
+       <h2>Futsal</h2>
+       <p>Meningkatkan keterampilan bermain bola dalam tim kecil.</p>
+     </div>
+     <div class="card">
+       <h2>Paskibra</h2>
+       <p>Menumbuhkan kedisplinan dan cinta tanah air.</p>
+     </div>
+     <div class="card">
+       <h2>Karya Ilmiah Remaja</h2>
+       <p>Mengembangkan ide kreatif dan penelitian siswa.</p>
+     </div>
+     <div class="card">
+       <h2>Tari tradisional</h2>
+       <p>Melestarikan budaya dan seni daerah.</p>
+     </div>
+     <div class="card">
+       <h2>Musik</h2>
+       <p>Menyalurkan bakat bermusik dan kreativitas siswa.</p>
+     </div>
+   </section>
+  </main>
+  <footer>
+    &copy; 2025 SMA NEGERI 9 KOTA CIREBON
+  </footer>
+  
+</body>
+</html>
